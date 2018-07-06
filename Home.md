@@ -29,3 +29,4 @@
 1. Увеличивается скорость перестраивания посылки на тросе.  
 
 ![](http://assets.vg247.com/current/2015/03/crossy_road_header_1.jpg)
+[АЫАЫ](https://drive.google.com/file/d/15Yg9pw8zvoWtOziI0lBFPUCQac--im3s/view?usp=sharing)
