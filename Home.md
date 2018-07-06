@@ -28,3 +28,4 @@
 * **Нажимная пластина**.
 1. Увеличивается скорость перестраивания посылки на тросе.  
 
+![](https://drive.google.com/file/d/15Yg9pw8zvoWtOziI0lBFPUCQac--im3s/view?usp=sharing)
