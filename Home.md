@@ -1,6 +1,6 @@
 Игра в изометрическом 3D. (2.5D)
 
-![пример изометрии](https://images.duckduckgo.com/iu/?u=http%3A%2F%2Fd2ujflorbtfzji.cloudfront.net%2Fkey-image%2F37a71d7c-4c10-4584-8ddf-1697a9e6a1e7.jpg&f=1)
+![Альфа структура](https://github.com/Micro4lik/jumper/blob/master/Jumper.png)
 
 Игра строится из миров, миры из уровней. Уровни генерируются случайно. Уровни отличаются набором компонентов, стилем, декорациями.
 
